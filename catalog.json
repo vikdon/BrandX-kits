@@ -1,0 +1,1309 @@
+{
+  "format": "BRANDX",
+  "formatVersion": "1.0",
+  "collectionVersion": "1.0.0",
+  "examples": [
+    {
+      "id": "brandx",
+      "name": "BRANDX",
+      "category": "Core",
+      "path": "examples/brandx.brandx"
+    },
+    {
+      "id": "avenor-motors",
+      "name": "Avenor Motors",
+      "category": "Showcase",
+      "path": "examples/avenor.brandx"
+    },
+    {
+      "id": "mirelle",
+      "name": "Mirelle",
+      "category": "Showcase",
+      "path": "examples/mirelle.brandx"
+    },
+    {
+      "id": "northform",
+      "name": "Northform",
+      "category": "Showcase",
+      "path": "examples/northform.brandx"
+    }
+  ],
+  "automotive": [
+    {
+      "path": "kits/automotive/abarth.brandx",
+      "id": "abarth",
+      "name": "Abarth",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.abarth.com/",
+      "identity": {
+        "observation": "The Abarth League shield places a black scorpion across a diagonal split, with yellow at upper left and red at lower right. The name sits in a separate dark band.",
+        "source": "https://www.abarth.com/content/dam/abarth/pdf/Abarth-League-ITA.pdf#page=1"
+      },
+      "colors": {
+        "yellow": {
+          "hex": "#FFCD00",
+          "context": "Third-party shield palette",
+          "source": "https://brandcolorcode.com/abarth"
+        },
+        "red": {
+          "hex": "#D7282F",
+          "context": "Third-party shield palette",
+          "source": "https://brandcolorcode.com/abarth"
+        },
+        "black": {
+          "hex": "#1A171B",
+          "context": "Third-party shield palette",
+          "source": "https://brandcolorcode.com/abarth"
+        },
+        "web-cta": {
+          "hex": "#E72020",
+          "context": "Red fill on a model discovery link",
+          "source": "https://www.abarth.com/"
+        },
+        "web-ink": {
+          "hex": "#111111",
+          "context": "Text on a light promotional button",
+          "source": "https://www.abarth.com/"
+        },
+        "web-lime": {
+          "hex": "#DAEF33",
+          "context": "Lime variant of a promotional button",
+          "source": "https://www.abarth.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Abarth_heavy",
+          "context": "CSS family on model headings",
+          "source": "https://www.abarth.com/"
+        },
+        {
+          "family": "Abarth_Light",
+          "context": "CSS family on service copy",
+          "source": "https://www.abarth.com/"
+        },
+        {
+          "family": "Abarth_Medium",
+          "context": "CSS family on campaign buttons",
+          "source": "https://www.abarth.com/"
+        }
+      ],
+      "preview": {
+        "accent": "web-cta",
+        "heading": "Abarth_heavy",
+        "body": "Abarth_Light"
+      }
+    },
+    {
+      "path": "kits/automotive/alfa-romeo.brandx",
+      "id": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.alfaromeo.com/",
+      "identity": {
+        "observation": "The 2015 emblem pairs a red cross with a green serpent inside a blue ring. Its metallic lettering is part of the badge artwork.",
+        "source": "https://www.arocaqld.com/downloads/logos/ar_brand_guidelines.pdf"
+      },
+      "colors": {
+        "navy": {
+          "hex": "#1B2441",
+          "context": "Third-party emblem swatches",
+          "source": "https://www.schemecolor.com/alfa-romeo-logo-colors.php"
+        },
+        "red": {
+          "hex": "#C22636",
+          "context": "Third-party emblem swatches",
+          "source": "https://www.schemecolor.com/alfa-romeo-logo-colors.php"
+        },
+        "green": {
+          "hex": "#01804F",
+          "context": "Third-party emblem swatches",
+          "source": "https://www.schemecolor.com/alfa-romeo-logo-colors.php"
+        },
+        "silver": {
+          "hex": "#BBBBBB",
+          "context": "Third-party emblem swatches",
+          "source": "https://www.schemecolor.com/alfa-romeo-logo-colors.php"
+        },
+        "blue": {
+          "hex": "#1C3D72",
+          "context": "Third-party emblem swatches",
+          "source": "https://www.schemecolor.com/alfa-romeo-logo-colors.php"
+        },
+        "web-heading": {
+          "hex": "#F4F4F4",
+          "context": "Heading on the market selector",
+          "source": "https://www.alfaromeo.com/choose-your-market"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Sequel",
+          "context": "CSS family observed in the heading of the market selector",
+          "source": "https://www.alfaromeo.com/choose-your-market"
+        },
+        {
+          "family": "Apex New",
+          "context": "Corporate type in the October 2015 identity guide, release 2.0",
+          "source": "https://www.arocaqld.com/downloads/logos/ar_brand_guidelines.pdf#page=35"
+        }
+      ],
+      "preview": {
+        "accent": "red",
+        "heading": "Sequel",
+        "body": "Sequel"
+      }
+    },
+    {
+      "path": "kits/automotive/aston-martin.brandx",
+      "id": "aston-martin",
+      "name": "Aston Martin",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.astonmartin.com/",
+      "identity": {
+        "observation": "The 2022 identity introduced a revised pair of wings. Match the version in the supplied artwork to the date of the campaign.",
+        "source": "https://www.astonmartin.com/en/our-world/news/2022/7/19/aston-martin-takes-off-into-new-era-with-brand-repositioning-and-new-iconic-wings-logo"
+      },
+      "colors": {
+        "green": {
+          "hex": "#00665E",
+          "context": "Green in the Brandfetch profile for astonmartin.com",
+          "source": "https://brandfetch.com/astonmartin.com"
+        },
+        "charcoal": {
+          "hex": "#121212",
+          "context": "Dark neutral from the same web profile",
+          "source": "https://brandfetch.com/astonmartin.com"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Light neutral from the same web profile",
+          "source": "https://brandfetch.com/astonmartin.com"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Aston Martin Sans",
+          "context": "Observed in web headings and body copy by Enrichr",
+          "source": "https://enrichr.dev/fonts/what-font-does-astonmartin-com-use.html"
+        }
+      ],
+      "preview": {
+        "accent": "green",
+        "heading": "Aston Martin Sans",
+        "body": "Aston Martin Sans"
+      }
+    },
+    {
+      "path": "kits/automotive/audi.brandx",
+      "id": "audi",
+      "name": "Audi",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.audi.com/",
+      "identity": {
+        "observation": "Audi gives black, white and Progressive Red equal status. The style guide specifies full opacity for these colors and provides separate grays for functional elements.",
+        "source": "https://styleguide.audi.com/document/1811"
+      },
+      "colors": {
+        "progressive-red": {
+          "hex": "#F50537",
+          "context": "Full-tone brand color in the Audi style guide",
+          "source": "https://styleguide.audi.com/document/1811"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Full-tone brand color in the Audi style guide",
+          "source": "https://styleguide.audi.com/document/1811"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Full-tone brand color in the Audi style guide",
+          "source": "https://styleguide.audi.com/document/1811"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Audi Type Extended",
+          "context": "Headline style in the Audi Type family",
+          "source": "https://styleguide.audi.com/document/1811"
+        },
+        {
+          "family": "Audi Type",
+          "context": "Base family in the Audi style guide",
+          "source": "https://styleguide.audi.com/document/1811"
+        }
+      ],
+      "preview": {
+        "accent": "progressive-red",
+        "heading": "Audi Type Extended",
+        "body": "Audi Type"
+      }
+    },
+    {
+      "path": "kits/automotive/bentley.brandx",
+      "id": "bentley",
+      "name": "Bentley",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.bentleymotors.com/",
+      "identity": {
+        "observation": "Bentley presented the fifth version of its winged B in 2025 alongside the opening of its Crewe design studio. Check the wing outline when matching an older vehicle to campaign artwork.",
+        "source": "https://www.bentleymotors.com/en/bentley-culture/design/new-bentley-wings.html"
+      },
+      "colors": {
+        "mineral-green": {
+          "hex": "#384D45",
+          "context": "Mineral Green in the Brandfetch profile for bentleymotors.com",
+          "source": "https://brandfetch.com/bentleymotors.com"
+        },
+        "celtic": {
+          "hex": "#173318",
+          "context": "Celtic in the same web profile",
+          "source": "https://brandfetch.com/bentleymotors.com"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Light neutral in the same web profile",
+          "source": "https://brandfetch.com/bentleymotors.com"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Bentley",
+          "context": "Family observed in headings and body text on bentleymotors.com by Enrichr",
+          "source": "https://enrichr.dev/fonts/what-font-does-bentleymotors-com-use.html"
+        }
+      ],
+      "preview": {
+        "accent": "mineral-green",
+        "heading": "Bentley",
+        "body": "Bentley"
+      }
+    },
+    {
+      "path": "kits/automotive/bmw.brandx",
+      "id": "bmw",
+      "name": "BMW",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.bmw.com/",
+      "identity": {
+        "observation": "The BMW Australia 2024 handbook shows a white-and-blue roundel over dark photographs. On white, the fallback artwork uses gray for the outer ring and lettering.",
+        "source": "https://marketinghub.bmw.com.au/wp-content/uploads/bmw-retail-marketing-handbook-2024.pdf#page=34"
+      },
+      "colors": {
+        "roundel-blue": {
+          "hex": "#0066B1",
+          "context": "Online symbol blue in the BMW Australia 2024 retail handbook, p. 37",
+          "source": "https://marketinghub.bmw.com.au/wp-content/uploads/bmw-retail-marketing-handbook-2024.pdf#page=37"
+        },
+        "roundel-white": {
+          "hex": "#FFFFFF",
+          "context": "Online symbol white in the BMW Australia 2024 retail handbook, p. 37",
+          "source": "https://marketinghub.bmw.com.au/wp-content/uploads/bmw-retail-marketing-handbook-2024.pdf#page=37"
+        },
+        "outline-gray": {
+          "hex": "#6F6F6F",
+          "context": "Fallback symbol outline and lettering on white, BMW Australia 2024 retail handbook, p. 37",
+          "source": "https://marketinghub.bmw.com.au/wp-content/uploads/bmw-retail-marketing-handbook-2024.pdf#page=37"
+        }
+      },
+      "fonts": [
+        {
+          "family": "BMW Type Next",
+          "context": "Retail typography in the BMW Australia 2024 handbook, p. 44",
+          "source": "https://marketinghub.bmw.com.au/wp-content/uploads/bmw-retail-marketing-handbook-2024.pdf#page=44"
+        }
+      ],
+      "preview": {
+        "accent": "roundel-blue",
+        "heading": "BMW Type Next",
+        "body": "BMW Type Next"
+      }
+    },
+    {
+      "path": "kits/automotive/chrysler.brandx",
+      "id": "chrysler",
+      "name": "Chrysler",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.chrysler.com/",
+      "identity": {
+        "observation": "The May 2013 communications guide treats the Chrysler wordmark and wing badge as a single composition. It distinguishes this from the placement of badges on vehicles.",
+        "source": "https://retrocdn.net/images/a/a3/TheChryslerBrand_2013-05.pdf#page=3"
+      },
+      "colors": {
+        "blue": {
+          "hex": "#203B68",
+          "context": "Third-party wing badge palette",
+          "source": "https://brandcolorcode.com/chrysler"
+        },
+        "silver": {
+          "hex": "#C7CED1",
+          "context": "Third-party wing badge palette",
+          "source": "https://brandcolorcode.com/chrysler"
+        },
+        "web-navy": {
+          "hex": "#063E77",
+          "context": "Text on the Pacifica exploration button",
+          "source": "https://www.chrysler.com/"
+        },
+        "web-cyan": {
+          "hex": "#17B4F1",
+          "context": "Background on the Pacifica exploration button",
+          "source": "https://www.chrysler.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Roboto",
+          "context": "Model heading on the US website",
+          "source": "https://www.chrysler.com/"
+        },
+        {
+          "family": "Red Hat Display",
+          "context": "Link text on a featured Pacifica button",
+          "source": "https://www.chrysler.com/"
+        }
+      ],
+      "preview": {
+        "accent": "web-cyan",
+        "heading": "Roboto",
+        "body": "Roboto"
+      }
+    },
+    {
+      "path": "kits/automotive/citroen.brandx",
+      "id": "citroen",
+      "name": "Citroën",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.citroen.com/",
+      "identity": {
+        "observation": "The double chevron traces back to the shape of the gear teeth that André Citroën manufactured before he built cars.",
+        "source": "https://www.citroen.co.uk/about-citroen/history.html"
+      },
+      "colors": {
+        "black": {
+          "hex": "#000000",
+          "context": "Third-party web palette for citroen.com",
+          "source": "https://brandfetch.com/citroen.com?collection=logos&library=default&view=library"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Third-party web palette for citroen.com",
+          "source": "https://brandfetch.com/citroen.com?collection=logos&library=default&view=library"
+        },
+        "web-red": {
+          "hex": "#DA291C",
+          "context": "Background of the market link to the UK site",
+          "source": "https://www.citroen.com/en"
+        },
+        "web-ink": {
+          "hex": "#3B3938",
+          "context": "Text in the footer",
+          "source": "https://www.citroen.com/en"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Citroen Type",
+          "context": "Market link and footer text on the international site",
+          "source": "https://www.citroen.com/en"
+        }
+      ],
+      "preview": {
+        "accent": "web-red",
+        "heading": "Citroen Type",
+        "body": "Citroen Type"
+      }
+    },
+    {
+      "path": "kits/automotive/dodge.brandx",
+      "id": "dodge",
+      "name": "Dodge",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.dodge.com/",
+      "identity": {
+        "observation": "The May 2013 guide shows both striped and unstriped wordmarks. Their clear-space diagrams use different measurements based on the letter D.",
+        "source": "https://retrocdn.net/images/8/8d/TheDodgeBrand_2013-05.pdf#page=4"
+      },
+      "colors": {
+        "red": {
+          "hex": "#FF0000",
+          "context": "Mark colors in the May 2013 usage guide",
+          "source": "https://retrocdn.net/images/8/8d/TheDodgeBrand_2013-05.pdf#page=12"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Mark colors in the May 2013 usage guide",
+          "source": "https://retrocdn.net/images/8/8d/TheDodgeBrand_2013-05.pdf#page=12"
+        },
+        "gray": {
+          "hex": "#ADAFB2",
+          "context": "Mark colors in the May 2013 usage guide",
+          "source": "https://retrocdn.net/images/8/8d/TheDodgeBrand_2013-05.pdf#page=12"
+        },
+        "web-red": {
+          "hex": "#D50000",
+          "context": "Background of the US Charger offers link",
+          "source": "https://www.dodge.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Barlow Condensed",
+          "context": "Offer link and campaign heading on the US site",
+          "source": "https://www.dodge.com/"
+        },
+        {
+          "family": "Roboto",
+          "context": "Navigation and body text on the US site",
+          "source": "https://www.dodge.com/"
+        }
+      ],
+      "preview": {
+        "accent": "web-red",
+        "heading": "Barlow Condensed",
+        "body": "Roboto"
+      }
+    },
+    {
+      "path": "kits/automotive/ds-automobiles.brandx",
+      "id": "ds-automobiles",
+      "name": "DS Automobiles",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.dsautomobiles.co.uk/",
+      "identity": {
+        "observation": "Black Foundry used upright forms and simple strokes in a 32-font system for DS Automobiles. The commission also covered the lettering of the wordmark.",
+        "source": "https://black-foundry.com/case-studies/ds-automobiles-brand-font/"
+      },
+      "colors": {
+        "dark-brown": {
+          "hex": "#1D1717",
+          "context": "Third-party monochrome logo swatch",
+          "source": "https://misterlogo.net/brand/dsautomobiles/"
+        },
+        "copper": {
+          "hex": "#C57931",
+          "context": "Third-party web palette for dsautomobiles.com",
+          "source": "https://brandfetch.com/dsautomobiles.com?collection=logos&library=default&view=library"
+        },
+        "charcoal": {
+          "hex": "#0D0D0D",
+          "context": "Third-party web palette for dsautomobiles.com",
+          "source": "https://brandfetch.com/dsautomobiles.com?collection=logos&library=default&view=library"
+        },
+        "blue": {
+          "hex": "#4A96D6",
+          "context": "Third-party web palette for dsautomobiles.com",
+          "source": "https://brandfetch.com/dsautomobiles.com?collection=logos&library=default&view=library"
+        },
+        "web-beige": {
+          "hex": "#D2C7BE",
+          "context": "Background of a UK slide selector",
+          "source": "https://www.dsautomobiles.co.uk/"
+        },
+        "web-ink": {
+          "hex": "#1A1B1B",
+          "context": "Text on a UK discovery link",
+          "source": "https://www.dsautomobiles.co.uk/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "DSAutomobilesPro",
+          "context": "Web family used on UK headings and interactive controls",
+          "source": "https://www.dsautomobiles.co.uk/"
+        }
+      ],
+      "preview": {
+        "accent": "copper",
+        "heading": "DSAutomobilesPro",
+        "body": "DSAutomobilesPro"
+      }
+    },
+    {
+      "path": "kits/automotive/ferrari.brandx",
+      "id": "ferrari",
+      "name": "Ferrari",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.ferrari.com/",
+      "identity": {
+        "observation": "Ferrari documents both a rectangular badge and a shield with the prancing horse. Choose the correct silhouette from the supplied artwork before sizing a placement.",
+        "source": "https://cdn.ferrari.com/cms/network/media/pdf/ferrari_nv_20-f_2018.12.31_1.pdf#page=54"
+      },
+      "colors": {
+        "web-red": {
+          "hex": "#DA291C",
+          "context": "Website accent measured by Siteprint in October 2026",
+          "source": "https://siteprint.app/design/ferrari/"
+        },
+        "web-ink": {
+          "hex": "#181818",
+          "context": "Text sampled on the same web page",
+          "source": "https://siteprint.app/design/ferrari/"
+        },
+        "web-canvas": {
+          "hex": "#FFFFFF",
+          "context": "Background sampled on the same web page",
+          "source": "https://siteprint.app/design/ferrari/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Ferrari Sans",
+          "context": "Display family sampled on ferrari.com in October 2026",
+          "source": "https://siteprint.app/design/ferrari/"
+        }
+      ],
+      "preview": {
+        "accent": "web-red",
+        "heading": "Ferrari Sans",
+        "body": "Ferrari Sans"
+      }
+    },
+    {
+      "path": "kits/automotive/fiat.brandx",
+      "id": "fiat",
+      "name": "FIAT",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.fiat.com/",
+      "identity": {
+        "observation": "The May 2015 guide sets FIAT in capitals within running copy, using the surrounding typeface. It reserves the badge artwork for separate placement.",
+        "source": "https://retrocdn.net/images/f/f7/TheFiatBrand_2013-05.pdf#page=12"
+      },
+      "colors": {
+        "red": {
+          "hex": "#941711",
+          "context": "Digital swatches in the May 2015 usage guide",
+          "source": "https://retrocdn.net/images/f/f7/TheFiatBrand_2013-05.pdf#page=15"
+        },
+        "rich-red": {
+          "hex": "#660000",
+          "context": "Digital swatches in the May 2015 usage guide",
+          "source": "https://retrocdn.net/images/f/f7/TheFiatBrand_2013-05.pdf#page=15"
+        },
+        "gray": {
+          "hex": "#666666",
+          "context": "Digital swatches in the May 2015 usage guide",
+          "source": "https://retrocdn.net/images/f/f7/TheFiatBrand_2013-05.pdf#page=15"
+        },
+        "black": {
+          "hex": "#020000",
+          "context": "Digital swatches in the May 2015 usage guide",
+          "source": "https://retrocdn.net/images/f/f7/TheFiatBrand_2013-05.pdf#page=15"
+        },
+        "web-black": {
+          "hex": "#000000",
+          "context": "Black text on a white discovery button",
+          "source": "https://www.fiat.com/"
+        },
+        "web-white": {
+          "hex": "#FFFFFF",
+          "context": "White model heading and button surface",
+          "source": "https://www.fiat.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Poppins",
+          "context": "Web model heading and navigation buttons",
+          "source": "https://www.fiat.com/"
+        },
+        {
+          "family": "Gill Sans",
+          "context": "Primary family in the archived FIAT brand book, page 13",
+          "source": "https://dorve.com/wp-content/uploads/2021/06/FIAT_Brand_Book_v2.pdf#page=13"
+        },
+        {
+          "family": "Bodoni Seventy Two ITC TT",
+          "context": "Display family in the archived FIAT brand book, page 13",
+          "source": "https://dorve.com/wp-content/uploads/2021/06/FIAT_Brand_Book_v2.pdf#page=13"
+        },
+        {
+          "family": "Helvetica",
+          "context": "Live digital text in the archived FIAT brand book, page 13",
+          "source": "https://dorve.com/wp-content/uploads/2021/06/FIAT_Brand_Book_v2.pdf#page=13"
+        }
+      ],
+      "preview": {
+        "accent": "red",
+        "heading": "Poppins",
+        "body": "Poppins"
+      }
+    },
+    {
+      "path": "kits/automotive/jeep.brandx",
+      "id": "jeep",
+      "name": "Jeep",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.jeep.com/",
+      "identity": {
+        "observation": "The postwar civilian grille uses seven vertical slots. The earlier military version had nine, a distinction that matters for heritage imagery.",
+        "source": "https://www.motortrend.com/features/jeep-logo"
+      },
+      "colors": {
+        "olive-green": {
+          "hex": "#485F2B",
+          "context": "Third-party logo swatch",
+          "source": "https://www.codeofcolors.com/jeep-colors.html"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Third-party logo swatch",
+          "source": "https://www.codeofcolors.com/jeep-colors.html"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Third-party web palette",
+          "source": "https://brandfetch.com/jeep.com"
+        },
+        "web-forest": {
+          "hex": "#487F70",
+          "context": "Background of a Wrangler discovery link on the US site",
+          "source": "https://www.jeep.com/"
+        },
+        "web-ink": {
+          "hex": "#212121",
+          "context": "Main heading on the US site",
+          "source": "https://www.jeep.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Roboto",
+          "context": "Vehicle heading and campaign links on the US site",
+          "source": "https://www.jeep.com/"
+        }
+      ],
+      "preview": {
+        "accent": "web-forest",
+        "heading": "Roboto",
+        "body": "Roboto"
+      }
+    },
+    {
+      "path": "kits/automotive/lancia.brandx",
+      "id": "lancia",
+      "name": "Lancia",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.lancia.com/",
+      "identity": {
+        "observation": "The 2022 emblem revisits the circle, shield and spear of the 1957 design with newly drawn lettering.",
+        "source": "https://www.lancia.com/lancia-new-era"
+      },
+      "colors": {
+        "blue": {
+          "hex": "#2E3180",
+          "context": "Third-party logo palette, edition unspecified",
+          "source": "https://brandcolorshub.com/brand/lancia"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Third-party logo palette, edition unspecified",
+          "source": "https://brandcolorshub.com/brand/lancia"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Third-party logo palette, edition unspecified",
+          "source": "https://brandcolorshub.com/brand/lancia"
+        },
+        "web-ink": {
+          "hex": "#222222",
+          "context": "Dark heading and navigation text",
+          "source": "https://www.lancia.com/"
+        },
+        "web-gray": {
+          "hex": "#787878",
+          "context": "Body copy in the powertrain section",
+          "source": "https://www.lancia.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Cormorant Garamond",
+          "context": "Web campaign headings",
+          "source": "https://www.lancia.com/"
+        },
+        {
+          "family": "Montserrat",
+          "context": "Body text in the powertrain section",
+          "source": "https://www.lancia.com/"
+        }
+      ],
+      "preview": {
+        "accent": "blue",
+        "heading": "Cormorant Garamond",
+        "body": "Montserrat"
+      }
+    },
+    {
+      "path": "kits/automotive/maserati.brandx",
+      "id": "maserati",
+      "name": "Maserati",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.maserati.com/global/en",
+      "identity": {
+        "observation": "The 2020 Trident has rounded outer points and revised proportions relative to the blue shield. Compare the silhouette with the intended edition when matching artwork.",
+        "source": "https://www.maserati.com/gb/en/brand/stories-of-audacity/100-years-maserati-trident-logo"
+      },
+      "colors": {
+        "navy-blue": {
+          "hex": "#002554",
+          "context": "Third-party brand palette",
+          "source": "https://pickxcolor.com/de/markenfarben/maserati"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Third-party brand palette",
+          "source": "https://pickxcolor.com/de/markenfarben/maserati"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Third-party brand palette",
+          "source": "https://pickxcolor.com/de/markenfarben/maserati"
+        },
+        "web-gold": {
+          "hex": "#FFC845",
+          "context": "Background of a model discovery button",
+          "source": "https://www.maserati.com/global/en"
+        },
+        "web-blue": {
+          "hex": "#0C2340",
+          "context": "Driving experience link on the global site",
+          "source": "https://www.maserati.com/global/en"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Everett",
+          "context": "Body copy and navigation on the global site",
+          "source": "https://www.maserati.com/global/en"
+        },
+        {
+          "family": "Everett-Light",
+          "context": "CSS family for model range headings on the global site",
+          "source": "https://www.maserati.com/global/en"
+        }
+      ],
+      "preview": {
+        "accent": "web-gold",
+        "heading": "Everett-Light",
+        "body": "Everett"
+      }
+    },
+    {
+      "path": "kits/automotive/mercedes-benz.brandx",
+      "id": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.mercedes-benz.com/",
+      "identity": {
+        "observation": "The heritage badge surrounds the three-pointed star with a laurel wreath. The upright radiator ornament uses a simpler circular outline.",
+        "source": "https://group.mercedes-benz.com/company/tradition/mercedes-benz/good-star.html"
+      },
+      "colors": {
+        "pure-blue": {
+          "hex": "#00ADEF",
+          "context": "Accent in the historical FZ Automotive dealer reference",
+          "source": "https://sites.google.com/fzautomotive.com/compliance/mercedes-benz"
+        },
+        "deep-black": {
+          "hex": "#000000",
+          "context": "Display background in the historical FZ Automotive dealer reference",
+          "source": "https://sites.google.com/fzautomotive.com/compliance/mercedes-benz"
+        },
+        "plain-white": {
+          "hex": "#FFFFFF",
+          "context": "Reading background in the historical FZ Automotive dealer reference",
+          "source": "https://sites.google.com/fzautomotive.com/compliance/mercedes-benz"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Corporate A",
+          "context": "Headline family in the historical FZ Automotive dealer reference",
+          "source": "https://sites.google.com/fzautomotive.com/compliance/mercedes-benz"
+        },
+        {
+          "family": "Corporate S",
+          "context": "Body and caption family in the historical FZ Automotive dealer reference",
+          "source": "https://sites.google.com/fzautomotive.com/compliance/mercedes-benz"
+        }
+      ],
+      "preview": {
+        "accent": "pure-blue",
+        "heading": "Corporate A",
+        "body": "Corporate S"
+      }
+    },
+    {
+      "path": "kits/automotive/opel.brandx",
+      "id": "opel",
+      "name": "Opel",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.opel.com/",
+      "identity": {
+        "observation": "The 2020 identity pairs a slimmer ring around the Blitz with a bright yellow first seen on the GT X Experimental concept.",
+        "source": "https://cdn.lifepr.de/a/55fbe89accbb060d/attachments/1085453.attachment/filename/New-Corporate-Identity-Opel-with-New-Image.pdf"
+      },
+      "colors": {
+        "bright-yellow": {
+          "hex": "#F7FF14",
+          "context": "Third-party digital swatch",
+          "source": "https://misterlogo.net/brand/opel/"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Opel club logo guidelines, HEX values",
+          "source": "https://www.opel-club-betreuung.de/media/pdf/Design-Guidelines-for-Opel-Clubs.pdf?m=1511272415#page=5"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Opel club logo guidelines, HEX values",
+          "source": "https://www.opel-club-betreuung.de/media/pdf/Design-Guidelines-for-Opel-Clubs.pdf?m=1511272415#page=5"
+        },
+        "web-gray": {
+          "hex": "#888888",
+          "context": "Body text on the worldwide landing page",
+          "source": "https://www.opel.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Opel Next",
+          "context": "Heading and footer on the worldwide landing page",
+          "source": "https://www.opel.com/"
+        }
+      ],
+      "preview": {
+        "accent": "bright-yellow",
+        "heading": "Opel Next",
+        "body": "Opel Next"
+      }
+    },
+    {
+      "path": "kits/automotive/peugeot.brandx",
+      "id": "peugeot",
+      "name": "Peugeot",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.peugeot.com/",
+      "identity": {
+        "observation": "The 2021 guide distinguishes the solid black shield for light backgrounds from the transparent variant for darker settings. It reserves blue for selective emphasis.",
+        "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=13"
+      },
+      "colors": {
+        "procyon-blue": {
+          "hex": "#00A3E0",
+          "context": "Peugeot Fundamentals, February 2021",
+          "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=16"
+        },
+        "vesta-grey": {
+          "hex": "#D0D3D4",
+          "context": "Peugeot Fundamentals, February 2021",
+          "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=16"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Peugeot Fundamentals, February 2021",
+          "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=16"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Peugeot Fundamentals, February 2021",
+          "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=16"
+        },
+        "web-gray": {
+          "hex": "#ADAEB2",
+          "context": "Secondary model label on the international landing page",
+          "source": "https://www.peugeot.com/en/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Peugeot",
+          "context": "Tutorials and vehicle links on the international site",
+          "source": "https://www.peugeot.com/en/"
+        },
+        {
+          "family": "Peugeot New",
+          "context": "The 2021 identity guide lists five weights with italic counterparts.",
+          "source": "https://www.gaapfrance.com/upload/media/default/0001/02/ebf3f99556a73cce3fde6c42d3519b9c76734413.pdf#page=21"
+        }
+      ],
+      "preview": {
+        "accent": "procyon-blue",
+        "heading": "Peugeot New",
+        "body": "Peugeot"
+      }
+    },
+    {
+      "path": "kits/automotive/porsche.brandx",
+      "id": "porsche",
+      "name": "Porsche",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.porsche.com/",
+      "identity": {
+        "observation": "The v4 design system switches text and canvas colors with the theme. The focus outline keeps the same blue in both modes.",
+        "source": "https://designsystem.porsche.com/v4/tokens/color/"
+      },
+      "colors": {
+        "light-primary": {
+          "hex": "#010205",
+          "context": "Porsche Design System v4 light primary and dark canvas, converted from hsl(225 66.7% 1.2%) to 8-bit sRGB",
+          "source": "https://designsystem.porsche.com/v4/tokens/color/"
+        },
+        "light-canvas": {
+          "hex": "#FFFFFF",
+          "context": "Porsche Design System v4 light canvas",
+          "source": "https://designsystem.porsche.com/v4/tokens/color/"
+        },
+        "dark-primary": {
+          "hex": "#FAFBFF",
+          "context": "Dark primary text, converted from hsl(225 100% 99%) to 8-bit sRGB",
+          "source": "https://designsystem.porsche.com/v4/tokens/color/"
+        },
+        "focus": {
+          "hex": "#1A44EA",
+          "context": "Keyboard focus indicator in both v4 themes",
+          "source": "https://designsystem.porsche.com/v4/tokens/color/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Porsche Next",
+          "context": "Digital interface family documented in the v4 font tokens",
+          "source": "https://designsystem.porsche.com/v4/tokens/font/"
+        }
+      ],
+      "preview": {
+        "accent": "light-primary",
+        "heading": "Porsche Next",
+        "body": "Porsche Next"
+      }
+    },
+    {
+      "path": "kits/automotive/ram.brandx",
+      "id": "ram",
+      "name": "Ram Trucks",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.ramtrucks.com/",
+      "identity": {
+        "observation": "The badge unveiled for the 1500 REV and Ramcharger connects all three letters of RAM. The grille version can illuminate while the side and tailgate badges stay unlit.",
+        "source": "https://www.caranddriver.com/news/a45759286/ram-trucks-unique-logo/"
+      },
+      "colors": {
+        "silver": {
+          "hex": "#C0C0C0",
+          "context": "Third-party reference for the traditional badge palette",
+          "source": "https://www.designyourway.net/blog/ram-logo/"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Third-party reference for the traditional badge palette",
+          "source": "https://www.designyourway.net/blog/ram-logo/"
+        },
+        "red-accent": {
+          "hex": "#CE1126",
+          "context": "Third-party reference for the traditional badge palette",
+          "source": "https://www.designyourway.net/blog/ram-logo/"
+        },
+        "web-red": {
+          "hex": "#880D00",
+          "context": "Build and price button background on the US site",
+          "source": "https://www.ramtrucks.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Rajdhani",
+          "context": "Trucks and vans heading on the US site",
+          "source": "https://www.ramtrucks.com/"
+        },
+        {
+          "family": "Roboto",
+          "context": "Navigation on the US site",
+          "source": "https://www.ramtrucks.com/"
+        }
+      ],
+      "preview": {
+        "accent": "web-red",
+        "heading": "Rajdhani",
+        "body": "Roboto"
+      }
+    },
+    {
+      "path": "kits/automotive/renault.brandx",
+      "id": "renault",
+      "name": "Renault",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.renault.fr/",
+      "identity": {
+        "observation": "The Renault network guide gives white the largest share of a digital layout. Small areas of yellow draw attention to selected information.",
+        "source": "https://brandstores.renault.com/sites/default/files/documents/files/renault_m_2024_en.pdf#page=14"
+      },
+      "colors": {
+        "primary-yellow": {
+          "hex": "#EFDF00",
+          "context": "Accent in the Renault 2024 network digital guide, p. 14",
+          "source": "https://brandstores.renault.com/sites/default/files/documents/files/renault_m_2024_en.pdf#page=14"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Main color in the Renault 2024 network digital guide, p. 14",
+          "source": "https://brandstores.renault.com/sites/default/files/documents/files/renault_m_2024_en.pdf#page=14"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Primary neutral in the Renault 2024 network digital guide, p. 14",
+          "source": "https://brandstores.renault.com/sites/default/files/documents/files/renault_m_2024_en.pdf#page=14"
+        }
+      },
+      "fonts": [
+        {
+          "family": "NouvelR",
+          "context": "Custom family commissioned from Black Foundry for six writing systems",
+          "source": "https://black-foundry.com/case-studies/nouvelr-for-renault/"
+        }
+      ],
+      "preview": {
+        "accent": "primary-yellow",
+        "heading": "NouvelR",
+        "body": "NouvelR"
+      }
+    },
+    {
+      "path": "kits/automotive/rolls-royce.brandx",
+      "id": "rolls-royce",
+      "name": "Rolls-Royce Motor Cars",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.rolls-roycemotorcars.com/",
+      "identity": {
+        "observation": "The 2020 identity pairs Purple Spirit with metallic Rose Gold. The announcement reserves the metallic finish for print, so the digital palette omits it.",
+        "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-announces-new-brand-identity/"
+      },
+      "colors": {
+        "purple": {
+          "hex": "#281432",
+          "context": "Purple swatch in the Brandfetch profile for the Chinese market",
+          "source": "https://brandfetch.com/rolls-roycemotorcars.com.cn"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Light neutral in the same regional profile",
+          "source": "https://brandfetch.com/rolls-roycemotorcars.com.cn"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Riviera Nights",
+          "context": "Custom typography named in the 2020 identity announcement",
+          "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-announces-new-brand-identity/"
+        }
+      ],
+      "preview": {
+        "accent": "purple",
+        "heading": "Riviera Nights",
+        "body": "Riviera Nights"
+      }
+    },
+    {
+      "path": "kits/automotive/skoda.brandx",
+      "id": "skoda",
+      "name": "Škoda",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.skoda-auto.com/",
+      "identity": {
+        "observation": "The 2022 Škoda identity pairs Emerald Green with Electric Green. Its flat logo omits the sculpted surfaces of the previous badge.",
+        "source": "https://www.skoda-storyboard.com/en/press-kits/skoda-explore-more-press-kit/skoda-auto-unveils-new-brand-identity-and-accelerates-e-campaign/"
+      },
+      "colors": {
+        "emerald-green": {
+          "hex": "#0E3A2F",
+          "context": "BrandColorCode transcription of the darker Škoda green",
+          "source": "https://brandcolorcode.com/skoda-auto"
+        },
+        "electric-green": {
+          "hex": "#78FAAE",
+          "context": "BrandColorCode transcription of the lighter Škoda green",
+          "source": "https://brandcolorcode.com/skoda-auto"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Škoda Next",
+          "context": "Corporate family in the Škoda identity guide, p. 16 (Listers copy)",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/skoda.ci.guidelines.pdf#page=16"
+        }
+      ],
+      "preview": {
+        "accent": "electric-green",
+        "heading": "Škoda Next",
+        "body": "Škoda Next"
+      }
+    },
+    {
+      "path": "kits/automotive/smart.brandx",
+      "id": "smart",
+      "name": "smart",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.smart.com/",
+      "identity": {
+        "observation": "The smart Brand Hub assigns electrifying lime to interaction cues, including hover states, and to infographics. Its black swatch has a small warm tint.",
+        "source": "https://brandhub.smart.com/en/design-elements/color.html"
+      },
+      "colors": {
+        "electrifying-lime": {
+          "hex": "#D7E600",
+          "context": "Signature interaction and infographic color in the smart Brand Hub",
+          "source": "https://brandhub.smart.com/en/design-elements/color.html"
+        },
+        "smart-black": {
+          "hex": "#141413",
+          "context": "Text, backgrounds and interface elements in the smart Brand Hub",
+          "source": "https://brandhub.smart.com/en/design-elements/color.html"
+        },
+        "smart-white": {
+          "hex": "#FFFFFF",
+          "context": "Text, backgrounds and interface elements in the smart Brand Hub",
+          "source": "https://brandhub.smart.com/en/design-elements/color.html"
+        }
+      },
+      "fonts": [
+        {
+          "family": "FOR smart Next",
+          "context": "One of the two custom families listed in the smart Brand Hub",
+          "source": "https://brandhub.smart.com/en/design-elements/typography.html"
+        },
+        {
+          "family": "FOR smart Sans",
+          "context": "Digital headings in the smart Brand Hub",
+          "source": "https://brandhub.smart.com/en/design-elements/typography.html"
+        }
+      ],
+      "preview": {
+        "accent": "electrifying-lime",
+        "heading": "FOR smart Sans",
+        "body": "FOR smart Next"
+      }
+    },
+    {
+      "path": "kits/automotive/vauxhall.brandx",
+      "id": "vauxhall",
+      "name": "Vauxhall",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.vauxhall.co.uk/",
+      "identity": {
+        "observation": "The 2020 redesign flattened the metallic griffin and removed the surrounding name. A small V remains within the emblem.",
+        "source": "https://www.vertumotors.com/news/vauxhall-introduces-new-logo-design/"
+      },
+      "colors": {
+        "red": {
+          "hex": "#D7001C",
+          "context": "Third-party logo palette",
+          "source": "https://www.brandcolorcode.com/vauxhall-motors"
+        },
+        "navy": {
+          "hex": "#000037",
+          "context": "Third-party logo palette",
+          "source": "https://www.brandcolorcode.com/vauxhall-motors"
+        },
+        "offer": {
+          "hex": "#CB0044",
+          "context": "Offer button in a UK vehicle promotion",
+          "source": "https://www.vauxhall.co.uk/"
+        },
+        "web-navy": {
+          "hex": "#002A42",
+          "context": "UK model button text",
+          "source": "https://www.vauxhall.co.uk/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Opel Next",
+          "context": "Shared family name shown in UK model selector styles",
+          "source": "https://www.vauxhall.co.uk/"
+        },
+        {
+          "family": "Vauxhall",
+          "context": "G-Type custom family for literature and advertising. The advertising variant has a lower x-height.",
+          "source": "https://g-type.com/custom-typefaces"
+        }
+      ],
+      "preview": {
+        "accent": "offer",
+        "heading": "Opel Next",
+        "body": "Opel Next"
+      }
+    },
+    {
+      "path": "kits/automotive/volkswagen.brandx",
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.volkswagen.com/",
+      "identity": {
+        "observation": "The 2019 Volkswagen redesign reduced the VW monogram and ring to a flat graphic. The mark can be reproduced without simulated chrome or lighting.",
+        "source": "https://www.volkswagen-newsroom.com/en/images/detail/volkswagen-unveils-new-brand-design-and-logo-30063"
+      },
+      "colors": {
+        "blue-600": {
+          "hex": "#001E50",
+          "context": "Digital primary in the Volkswagen retailer website guide, p. 18 (Listers copy)",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/volkswagen.ci.guidelines.pdf#page=18"
+        },
+        "blue-200": {
+          "hex": "#00B0F0",
+          "context": "Digital primary in the Volkswagen retailer website guide, p. 18 (Listers copy)",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/volkswagen.ci.guidelines.pdf#page=18"
+        },
+        "white-000": {
+          "hex": "#FFFFFF",
+          "context": "Digital primary in the Volkswagen retailer website guide, p. 18 (Listers copy)",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/volkswagen.ci.guidelines.pdf#page=18"
+        }
+      },
+      "fonts": [
+        {
+          "family": "VW Head",
+          "context": "Retail website headlines, light and bold styles",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/volkswagen.ci.guidelines.pdf#page=20"
+        },
+        {
+          "family": "VW Text",
+          "context": "Retail website text, regular and bold styles",
+          "source": "https://styleguide.dev.apps.listers.co.uk/assets/pdf/guidelines/volkswagen.ci.guidelines.pdf#page=20"
+        }
+      ],
+      "preview": {
+        "accent": "blue-600",
+        "heading": "VW Head",
+        "body": "VW Text"
+      }
+    }
+  ]
+}
