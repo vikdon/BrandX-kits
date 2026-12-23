@@ -1,7 +1,7 @@
 {
   "format": "BRANDX",
   "formatVersion": "1.0",
-  "collectionVersion": "1.0.0",
+  "collectionVersion": "1.1.0",
   "examples": [
     {
       "id": "brandx",
@@ -28,12 +28,199 @@
       "path": "examples/northform.brandx"
     }
   ],
+  "categories": {
+    "apparel": "Apparel",
+    "automotive": "Automotive",
+    "food-and-beverage": "Food & Beverage",
+    "technology": "Technology"
+  },
+  "apparel": [
+    {
+      "path": "kits/apparel/adidas.brandx",
+      "id": "adidas",
+      "name": "adidas",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.adidas.com/us",
+      "identity": {
+        "observation": "The Performance mark builds a rising silhouette from three slanted bars. The Trefoil identifies the Originals line.",
+        "source": "https://www.adidas.com/us/blog/932571-adidas-logos-history-and-meaning"
+      },
+      "colors": {
+        "black": {
+          "hex": "#000000",
+          "context": "Selected chip background on a light surface in the adidas web component library",
+          "source": "https://esm.glass.adidas.com/@adl/collection@7.2.0/style.css"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Text on a selected dark chip in the same component library",
+          "source": "https://esm.glass.adidas.com/@adl/collection@7.2.0/style.css"
+        },
+        "border": {
+          "hex": "#D9DBDD",
+          "context": "Fallback border for a selected chip on a light surface",
+          "source": "https://esm.glass.adidas.com/@adl/collection@7.2.0/style.css"
+        }
+      },
+      "fonts": [
+        {
+          "family": "adidasFG",
+          "context": "Desktop hero headline token in the adidas web design system",
+          "source": "https://esm.glass.adidas.com/@adl/stripes-tokens-web-adidas@1.2.83/css/index.css"
+        },
+        {
+          "family": "AdihausDIN",
+          "context": "Split banner body copy and button labels",
+          "source": "https://esm.glass.adidas.com/@adl/stripes-tokens-web-adidas@1.2.83/css/index.css"
+        }
+      ],
+      "preview": {
+        "accent": "black",
+        "heading": "adidasFG",
+        "body": "AdihausDIN"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/adidas.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Performance mark with three ascending bars",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "914191458c0f416cfb1e5ad5750c55e87bd9a6cdc38259cfba70932b30a9237b",
+        "sha256": "70e1fed22c55488c28718a81137bebe5f79ddc6dfd76b99358720ad2111e3d37"
+      }
+    },
+    {
+      "path": "kits/apparel/nike.brandx",
+      "id": "nike",
+      "name": "Nike",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.nike.com/",
+      "identity": {
+        "observation": "The Swoosh curves around a rounded heel and narrows to a long point at the right. It can appear on its own without the Nike name.",
+        "source": "https://about.nike.com/en/newsroom/collections/nike-inc-logos"
+      },
+      "colors": {
+        "orange": {
+          "hex": "#FF5000",
+          "context": "Nike orange resolves to orange 400 in the German storefront stylesheet",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        },
+        "black": {
+          "hex": "#111111",
+          "context": "Black token in the storefront palette",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "White token in the storefront palette",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        },
+        "grey": {
+          "hex": "#707072",
+          "context": "Grey 500 in the storefront palette",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Nike Futura ND",
+          "context": "Display 1 style for narrow screens in the German storefront stylesheet",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        },
+        {
+          "family": "Helvetica Now Text",
+          "context": "Body 1 style in the same stylesheet",
+          "source": "https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.de-de.min.css"
+        }
+      ],
+      "preview": {
+        "accent": "orange",
+        "heading": "Nike Futura ND",
+        "body": "Helvetica Now Text"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/nike.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Swoosh",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "1792451e1b6393bd1d7153830f8aa55a0a49eddd1c3b65ed6fa13c68d7d5a547",
+        "sha256": "1d05d6ab89a56b28ed02813596b13724a4791730eaa7151ba5e9c54e8ead6215"
+      }
+    },
+    {
+      "path": "kits/apparel/puma.brandx",
+      "id": "puma",
+      "name": "PUMA",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://us.puma.com/us/en",
+      "identity": {
+        "observation": "The jumping cat faces left. Its forelegs reach forward while the raised tail curves back above the hind legs.",
+        "source": "https://about.puma.com/sites/default/files/financial-report/2024/puma-fact-sheet-deutsch-q4-fy-2024.pdf#page=1"
+      },
+      "colors": {
+        "ink": {
+          "hex": "#191919",
+          "context": "Default text on the US storefront",
+          "source": "https://us.puma.com/us/en"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "US storefront page background",
+          "source": "https://us.puma.com/us/en"
+        },
+        "red": {
+          "hex": "#BA2B20",
+          "context": "Red text utility in the US storefront CSS",
+          "source": "https://us.puma.com/us/en"
+        },
+        "track": {
+          "hex": "#DFE0E1",
+          "context": "Scrollbar track on the US storefront",
+          "source": "https://us.puma.com/us/en"
+        }
+      },
+      "fonts": [
+        {
+          "family": "FFDINforPuma",
+          "context": "First family in the US storefront body text stack",
+          "source": "https://us.puma.com/us/en"
+        }
+      ],
+      "preview": {
+        "accent": "ink",
+        "heading": "FFDINforPuma",
+        "body": "FFDINforPuma"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/puma.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Leaping cat",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "67a04c6aae392c014fd410d2e9df0bfbc6bab2bfc8171d46373a0b39c98a605d",
+        "sha256": "6f08c8a7da78c74d998b97b1f0eced077974c3e44b214847e7a34b18c6304c2d"
+      }
+    }
+  ],
   "automotive": [
     {
       "path": "kits/automotive/abarth.brandx",
       "id": "abarth",
       "name": "Abarth",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.abarth.com/",
       "identity": {
@@ -93,13 +280,26 @@
         "accent": "web-cta",
         "heading": "Abarth_heavy",
         "body": "Abarth_Light"
+      },
+      "logo": {
+        "source": "https://raw.githubusercontent.com/elax46/custom-brand-icons/8f03d1c4dbad0e5a4c9f2868c2b8e09647ed2c55/icon-svg/abarth.svg",
+        "credit": "Emanuele, Custom Brand Icons",
+        "variant": "Monochrome scorpion shield",
+        "terms": "https://github.com/elax46/custom-brand-icons/blob/8f03d1c4dbad0e5a4c9f2868c2b8e09647ed2c55/LICENSE",
+        "license": "MIT for the source icon. Trademark rights are separate. See the notice in assets/reference.json.",
+        "notice": "MIT License\n\nCopyright (c) 2026\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "c0b2ec2bc204abdcb4cd3f2ecbb46b8761cf6a7a2cad6d5e6d5ce1f5e453486a",
+        "sha256": "5b47fe2e9932a9af1baf70a8dc0d7f7cc249015ef88e87224d58b7b11175f3f5"
       }
     },
     {
       "path": "kits/automotive/alfa-romeo.brandx",
       "id": "alfa-romeo",
       "name": "Alfa Romeo",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.alfaromeo.com/",
       "identity": {
@@ -154,13 +354,25 @@
         "accent": "red",
         "heading": "Sequel",
         "body": "Sequel"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/alfaromeo.svg",
+        "credit": "Simple Icons 14.15.0",
+        "variant": "Circular cross and serpent badge",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/14.15.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "c3d25becfb70b68ceb2d8f4f086dea3bf7ee4f28ea2d3e0fbf27f825ef991fd7",
+        "sha256": "c2d76673bc3e2911d11a868b8bf979ac92b893400653ba58e24c952845bea477"
       }
     },
     {
       "path": "kits/automotive/aston-martin.brandx",
       "id": "aston-martin",
       "name": "Aston Martin",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.astonmartin.com/",
       "identity": {
@@ -195,13 +407,25 @@
         "accent": "green",
         "heading": "Aston Martin Sans",
         "body": "Aston Martin Sans"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/astonmartin.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Winged wordmark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#00665E"
+        ],
+        "sourceSha256": "c6423d510896fb31d55f51b48c26ca0f3849d4fe107c576a1c50153314bd86de",
+        "sha256": "41a5c7f2f7c40320b49089369db58a5490c4d1fd2ba3790f163262bcedc20504"
       }
     },
     {
       "path": "kits/automotive/audi.brandx",
       "id": "audi",
       "name": "Audi",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.audi.com/",
       "identity": {
@@ -241,13 +465,25 @@
         "accent": "progressive-red",
         "heading": "Audi Type Extended",
         "body": "Audi Type"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/audi.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Four interlocking rings",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "daebead0fb61bc8cd88e90adabca5161a9b52a8d4202ce89c18daeab6bd70d7e",
+        "sha256": "32daaed559a996ef908e706bd21d0747fc807455d15e79fbe34ac5cd9859f900"
       }
     },
     {
       "path": "kits/automotive/bentley.brandx",
       "id": "bentley",
       "name": "Bentley",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.bentleymotors.com/",
       "identity": {
@@ -282,13 +518,25 @@
         "accent": "mineral-green",
         "heading": "Bentley",
         "body": "Bentley"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/bentley.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Winged B emblem",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "1f07419b93ca531876dcdddae4627e3b0588e2a05479b7cf57bb1419603b80f4",
+        "sha256": "642f36a12c2c47ce18ed93b4f9c93a43997fba07f5ea4588d24dc9e6d80d7b96"
       }
     },
     {
       "path": "kits/automotive/bmw.brandx",
       "id": "bmw",
       "name": "BMW",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.bmw.com/",
       "identity": {
@@ -323,13 +571,25 @@
         "accent": "roundel-blue",
         "heading": "BMW Type Next",
         "body": "BMW Type Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/bmw.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Monochrome roundel",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "d2a396f98f388b06861ed887a0d9830ed5e32224726c2acf000250e6ef289dcf",
+        "sha256": "43a3f712a4967ec4a827bbf4a038ea200c51fc4c8d353fea819a8490c1e6824c"
       }
     },
     {
       "path": "kits/automotive/chrysler.brandx",
       "id": "chrysler",
       "name": "Chrysler",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.chrysler.com/",
       "identity": {
@@ -374,13 +634,25 @@
         "accent": "web-cyan",
         "heading": "Roboto",
         "body": "Roboto"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/chrysler.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Wing emblem with wordmark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "760fe7ef4fccc504bee0a9f4ac91e2ca23bffd9c294aa92a3922538b50c3c403",
+        "sha256": "0c4ff8d1d7346ded75190fe1921d10e7e61c55f28914b137b2f5d8d10a77366d"
       }
     },
     {
       "path": "kits/automotive/citroen.brandx",
       "id": "citroen",
       "name": "Citroën",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.citroen.com/",
       "identity": {
@@ -420,13 +692,25 @@
         "accent": "web-red",
         "heading": "Citroen Type",
         "body": "Citroen Type"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/citroen.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Double chevron inside an oval",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "99a313e559f14eec272fea440d1ae3c92ac25438145efd31276da50192fefc28",
+        "sha256": "3bd5e2fdee816dfa272c2add33692c0d6494ecd76c13e1462872b0f1d59865e8"
       }
     },
     {
       "path": "kits/automotive/dodge.brandx",
       "id": "dodge",
       "name": "Dodge",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.dodge.com/",
       "identity": {
@@ -471,13 +755,26 @@
         "accent": "web-red",
         "heading": "Barlow Condensed",
         "body": "Roboto"
+      },
+      "logo": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dodge_black_logo.svg",
+        "credit": "Wikimedia Commons",
+        "variant": "Black Dodge wordmark with twin red slashes",
+        "terms": "https://commons.wikimedia.org/wiki/File:Dodge_black_logo.svg",
+        "license": "The source page labels the artwork PD-textlogo. Trademark rights are separate.",
+        "fills": [
+          "#D50000",
+          "#000000"
+        ],
+        "sourceSha256": "4c8763a4362ccc41d458e69027f2a4d87cf71631f382b39720cf92d3e6514186",
+        "sha256": "2d4e7d32c6d2ccf4142de2c7ef3bab05896dbcf4f8f9ea4fb779197abf6d2406"
       }
     },
     {
       "path": "kits/automotive/ds-automobiles.brandx",
       "id": "ds-automobiles",
       "name": "DS Automobiles",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.dsautomobiles.co.uk/",
       "identity": {
@@ -527,13 +824,25 @@
         "accent": "copper",
         "heading": "DSAutomobilesPro",
         "body": "DSAutomobilesPro"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/dsautomobiles.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Geometric DS monogram",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "fde576a29c2a252ad537fe3234c5e02cbda039ee9fe3cf6718561915e0b12bdf",
+        "sha256": "dcb4ed05742069f93a2e87ba5cf02a36a1a26e237989209988dc2d7811f038fc"
       }
     },
     {
       "path": "kits/automotive/ferrari.brandx",
       "id": "ferrari",
       "name": "Ferrari",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.ferrari.com/",
       "identity": {
@@ -568,13 +877,25 @@
         "accent": "web-red",
         "heading": "Ferrari Sans",
         "body": "Ferrari Sans"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/ferrari.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Prancing horse silhouette",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "583319b753b043bcfd0a06c3d5889cfe36c30d81262635ed5d24e14f31fa9735",
+        "sha256": "5e361c0e128c15473df77fea8bbf8f95f61e99f79e4350ea0f1d405fbebc12b7"
       }
     },
     {
       "path": "kits/automotive/fiat.brandx",
       "id": "fiat",
       "name": "FIAT",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.fiat.com/",
       "identity": {
@@ -639,13 +960,25 @@
         "accent": "red",
         "heading": "Poppins",
         "body": "Poppins"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/fiat.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Round FIAT badge",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#941711"
+        ],
+        "sourceSha256": "73801d77295b1e306a53e98137051c06feb74f6a2c15bf90f7c982d28b295292",
+        "sha256": "a5efb3f55960fc9965ae7fd6cd804e5ad300df40d8c5c57df76938e75103fa35"
       }
     },
     {
       "path": "kits/automotive/jeep.brandx",
       "id": "jeep",
       "name": "Jeep",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.jeep.com/",
       "identity": {
@@ -690,13 +1023,25 @@
         "accent": "web-forest",
         "heading": "Roboto",
         "body": "Roboto"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/jeep.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Jeep wordmark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "b06a5248c18bf0c0b3181dc52f20558f8e85d6952424f52e7b285410bfd47864",
+        "sha256": "8e453412e4d7ca13c27609344f232aadaec95300c9bba680b66af19bd59c555b"
       }
     },
     {
       "path": "kits/automotive/lancia.brandx",
       "id": "lancia",
       "name": "Lancia",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.lancia.com/",
       "identity": {
@@ -746,13 +1091,25 @@
         "accent": "blue",
         "heading": "Cormorant Garamond",
         "body": "Montserrat"
+      },
+      "logo": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lancia_Logo_2023.svg",
+        "credit": "Wikimedia Commons",
+        "variant": "2023 Lancia wordmark",
+        "terms": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg",
+        "license": "The source page labels the artwork PD-textlogo. Trademark rights are separate.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "dbfa9031581ab0ecb89d09369a44e0a6075978b966db23cac647a56775250fa8",
+        "sha256": "5ca1ffd3323cc892e24cf85e9e2011dc831d2cc41c68e4710b8f3f7404668098"
       }
     },
     {
       "path": "kits/automotive/maserati.brandx",
       "id": "maserati",
       "name": "Maserati",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.maserati.com/global/en",
       "identity": {
@@ -802,13 +1159,25 @@
         "accent": "web-gold",
         "heading": "Everett-Light",
         "body": "Everett"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/maserati.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Trident symbol",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#0C2340"
+        ],
+        "sourceSha256": "be4ff671866eb694fa6f5756a5ffdef5b9694c4b3c895ff01427b9d98d144b91",
+        "sha256": "dfe48b66cde3bfe3c9a6618893656500b20984bc02573deb581750d23814e0c5"
       }
     },
     {
       "path": "kits/automotive/mercedes-benz.brandx",
       "id": "mercedes-benz",
       "name": "Mercedes-Benz",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.mercedes-benz.com/",
       "identity": {
@@ -848,13 +1217,25 @@
         "accent": "pure-blue",
         "heading": "Corporate A",
         "body": "Corporate S"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/mercedes.svg",
+        "credit": "Simple Icons 14.15.0",
+        "variant": "Three-pointed star in a ring",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/14.15.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "26417721062cb3dc1cbe26cece9373d863c873ee5ee66122a9177e417a6606a7",
+        "sha256": "7b90ed31e736ced68ad6027ae1419d001ab18c0de1246973723ee48a3d890adc"
       }
     },
     {
       "path": "kits/automotive/opel.brandx",
       "id": "opel",
       "name": "Opel",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.opel.com/",
       "identity": {
@@ -894,13 +1275,25 @@
         "accent": "bright-yellow",
         "heading": "Opel Next",
         "body": "Opel Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/opel.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Blitz and ring",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "ce74d329dfd29a974ef8c126d6ecdc53e4bb7e8505641f38e6cd8d0030efaa87",
+        "sha256": "9504f585bb68949ab3c8165abc36624d8a84ae4bb1b8746d32ebffc35641795a"
       }
     },
     {
       "path": "kits/automotive/peugeot.brandx",
       "id": "peugeot",
       "name": "Peugeot",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.peugeot.com/",
       "identity": {
@@ -950,13 +1343,25 @@
         "accent": "procyon-blue",
         "heading": "Peugeot New",
         "body": "Peugeot"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/peugeot.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Lion head shield",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "52eac20d95c797916ee5ce7344a0e2a647472a9e560af2f2e1e4f45f0de7edf3",
+        "sha256": "f8e3372836a71d47446e6ed756d70f03370c0478c9051eeca62d7e63e8bcdd15"
       }
     },
     {
       "path": "kits/automotive/porsche.brandx",
       "id": "porsche",
       "name": "Porsche",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.porsche.com/",
       "identity": {
@@ -996,13 +1401,25 @@
         "accent": "light-primary",
         "heading": "Porsche Next",
         "body": "Porsche Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/porsche.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Monochrome crest",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "cc78f5661cf80886fa5d94bd13a0f32eca0ba39716dd8154f454bb992c8864a0",
+        "sha256": "6dea5478ff8cb4d0c8ebed742f36bf3e920404d90255c79a4dcab7a5727e105d"
       }
     },
     {
       "path": "kits/automotive/ram.brandx",
       "id": "ram",
       "name": "Ram Trucks",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.ramtrucks.com/",
       "identity": {
@@ -1047,13 +1464,25 @@
         "accent": "web-red",
         "heading": "Rajdhani",
         "body": "Roboto"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/ram.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Ram head shield and wordmark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "fc5e3086092934d242f34c0e3098b1e745c0c975349702015e4298199250b9b0",
+        "sha256": "d7dd155baa07d55b4ec5dbc21f4afacc5f3c6066139a2c8598e7ea22d2377eef"
       }
     },
     {
       "path": "kits/automotive/renault.brandx",
       "id": "renault",
       "name": "Renault",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.renault.fr/",
       "identity": {
@@ -1088,13 +1517,25 @@
         "accent": "primary-yellow",
         "heading": "NouvelR",
         "body": "NouvelR"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/renault.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Outlined diamond",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "59a8b5df584c85f680e2f81b8255a3bbf562ce291c5a9db6a78f393c4ecad7d6",
+        "sha256": "ba1da2a635bf1c599ddef6aa81971f5ec995f0b2dee71a793125c74a5360ff09"
       }
     },
     {
       "path": "kits/automotive/rolls-royce.brandx",
       "id": "rolls-royce",
       "name": "Rolls-Royce Motor Cars",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.rolls-roycemotorcars.com/",
       "identity": {
@@ -1124,13 +1565,25 @@
         "accent": "purple",
         "heading": "Riviera Nights",
         "body": "Riviera Nights"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/rollsroyce.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Interlocking RR monogram",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#281432"
+        ],
+        "sourceSha256": "08b4e1fec2499029d9ec3e8d76d59857b5ae22856261096cdde07cdc5424e0b0",
+        "sha256": "7dea2f0ec5bc8bfd6c6b5832050a4eb6bec413bea56f26052d9f44548fcf2c70"
       }
     },
     {
       "path": "kits/automotive/skoda.brandx",
       "id": "skoda",
       "name": "Škoda",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.skoda-auto.com/",
       "identity": {
@@ -1160,13 +1613,25 @@
         "accent": "electric-green",
         "heading": "Škoda Next",
         "body": "Škoda Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/skoda.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Winged arrow in a ring",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#0E3A2F"
+        ],
+        "sourceSha256": "72ca42ed6cc6d393e00d0aea0eee4aeae96cc0c86ca8e727145fbf8b6ff24c38",
+        "sha256": "df2bb07edb487611f2b0cbde765feec8f0946ef5afd7469ad85125e85f151ed4"
       }
     },
     {
       "path": "kits/automotive/smart.brandx",
       "id": "smart",
       "name": "smart",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.smart.com/",
       "identity": {
@@ -1206,13 +1671,25 @@
         "accent": "electrifying-lime",
         "heading": "FOR smart Sans",
         "body": "FOR smart Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/smart.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Circular symbol with arrow",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "ae7c0c92c9ebd055b732bc4f882cfa14dd0b3b7099628405d8408420bffe18fd",
+        "sha256": "3cead4f66e3333c6f19bfaad21eb3632ac3fd3972b94c711131a925b0fe7dbd6"
       }
     },
     {
       "path": "kits/automotive/vauxhall.brandx",
       "id": "vauxhall",
       "name": "Vauxhall",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.vauxhall.co.uk/",
       "identity": {
@@ -1257,13 +1734,25 @@
         "accent": "offer",
         "heading": "Opel Next",
         "body": "Opel Next"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/vauxhall.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Griffin and V in a circle",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#EB001E"
+        ],
+        "sourceSha256": "1da470fc0de1c62e9d8e377ba775d8e8a947e022a16fe5b65d7782c0bec44bbe",
+        "sha256": "b775f9c516568b55701c06f7676df19c9ff03f1d18f320ea15ce845228238d1c"
       }
     },
     {
       "path": "kits/automotive/volkswagen.brandx",
       "id": "volkswagen",
       "name": "Volkswagen",
-      "revision": "1",
+      "revision": "2",
       "reviewed": "2026-12-23",
       "website": "https://www.volkswagen.com/",
       "identity": {
@@ -1303,6 +1792,389 @@
         "accent": "blue-600",
         "heading": "VW Head",
         "body": "VW Text"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/volkswagen.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "VW monogram and ring",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#001E50"
+        ],
+        "sourceSha256": "de8379968dc31340ab9a06fd54f01d59be56f9846bc07938b9da5bd24407034f",
+        "sha256": "3167ccb6503ae99e4aff9dcd168fde64151621c851c24b010e54f80734c17940"
+      }
+    }
+  ],
+  "food-and-beverage": [
+    {
+      "path": "kits/food-and-beverage/coca-cola.brandx",
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.coca-cola.com/us/en",
+      "identity": {
+        "observation": "The Spencerian script links the letters within each half of the name. The long strokes of the capital Cs frame the lowercase letters.",
+        "source": "https://www.coca-colacompany.com/media-center/coca-cola-sharpens-its-identity-under-one-bold-visual-system"
+      },
+      "colors": {
+        "red": {
+          "hex": "#EA0000",
+          "context": "Primary brand icon token on the US site",
+          "source": "https://www.coca-cola.com/us/en"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "Secondary brand icon token on the US site",
+          "source": "https://www.coca-cola.com/us/en"
+        },
+        "ink": {
+          "hex": "#000000",
+          "context": "Default text on the main web action",
+          "source": "https://www.coca-cola.com/us/en"
+        },
+        "muted": {
+          "hex": "#6C6C6C",
+          "context": "Disabled text on the main web action",
+          "source": "https://www.coca-cola.com/us/en"
+        }
+      },
+      "fonts": [
+        {
+          "family": "TCCC-UnityText",
+          "context": "Heading, body and action text in the US web theme",
+          "source": "https://www.coca-cola.com/us/en"
+        }
+      ],
+      "preview": {
+        "accent": "red",
+        "heading": "TCCC-UnityText",
+        "body": "TCCC-UnityText"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/cocacola.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Red script wordmark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#EA0000"
+        ],
+        "sourceSha256": "3c73054978b99314e6c4cb3aa9ffeebe4becf0f66739a3c2771878756cf402ac",
+        "sha256": "d3778bd936cf21e18b76aa97a2c00726637b2329c801eab57113cf8ba83ec34e"
+      }
+    },
+    {
+      "path": "kits/food-and-beverage/mcdonalds.brandx",
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.mcdonalds.com/us/en-us.html",
+      "identity": {
+        "observation": "The Golden Arches form a broad M. The inside curves meet at the center while the outer legs reach the baseline.",
+        "source": "https://www.mcdonalds.com/us/en-us.html"
+      },
+      "colors": {
+        "gold": {
+          "hex": "#FFBC0D",
+          "context": "Primary button background and McD gold utility on the US site",
+          "source": "https://www.mcdonalds.com/us/en-us.html"
+        },
+        "red": {
+          "hex": "#D90007",
+          "context": "McD red background utility on the US site",
+          "source": "https://www.mcdonalds.com/us/en-us.html"
+        },
+        "ink": {
+          "hex": "#292929",
+          "context": "Primary button text",
+          "source": "https://www.mcdonalds.com/us/en-us.html"
+        },
+        "hover": {
+          "hex": "#F4F4F4",
+          "context": "Secondary button hover background",
+          "source": "https://www.mcdonalds.com/us/en-us.html"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Speedee",
+          "context": "Regular web face declared by the US site stylesheet",
+          "source": "https://www.mcdonalds.com/us/en-us.html"
+        }
+      ],
+      "preview": {
+        "accent": "gold",
+        "heading": "Speedee",
+        "body": "Speedee"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/mcdonalds.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Golden Arches",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#FFBC0D"
+        ],
+        "sourceSha256": "35c203615d2d5d61184ea1f4ded91ebbf329a59e7e2d52e0a640f3b8fd8b740a",
+        "sha256": "09db7b6bf4d34df1fc807763250b28f3f2dc2c670da893a4a0438e602e843e63"
+      }
+    },
+    {
+      "path": "kits/food-and-beverage/starbucks.brandx",
+      "id": "starbucks",
+      "name": "Starbucks",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.starbucks.com/",
+      "identity": {
+        "observation": "A crown sits above the face at the center of the Siren mark. Curving bands of hair and the two tails follow the edge of the disk.",
+        "source": "https://www.starbucks.com/assets/icons/siren.svg"
+      },
+      "colors": {
+        "green": {
+          "hex": "#00704A",
+          "context": "Siren artwork in the US navigation",
+          "source": "https://www.starbucks.com/assets/icons/siren.svg"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "White circle behind the green Siren artwork",
+          "source": "https://www.starbucks.com/assets/icons/siren.svg"
+        },
+        "campaign-green": {
+          "hex": "#006242",
+          "context": "Green promotional panel on the US homepage",
+          "source": "https://www.starbucks.com/"
+        },
+        "campaign-cream": {
+          "hex": "#F5F1EB",
+          "context": "Pale promotional panel on the US homepage",
+          "source": "https://www.starbucks.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "SoDoSans",
+          "context": "CSS family for regular and semibold text on the US website",
+          "source": "https://www.starbucks.com/"
+        }
+      ],
+      "preview": {
+        "accent": "green",
+        "heading": "SoDoSans",
+        "body": "SoDoSans"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/starbucks.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Green Siren symbol",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#00704A"
+        ],
+        "sourceSha256": "b12ac9042b77a04d88f28e5be655719dd1e321b0b700ea5a280df4e1ca8c23c8",
+        "sha256": "74a08bdc0d1206eabe2cb50bd970c9cb24d153972ba93ffda9767f2f8ece446c"
+      }
+    }
+  ],
+  "technology": [
+    {
+      "path": "kits/technology/apple.brandx",
+      "id": "apple",
+      "name": "Apple",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.apple.com/",
+      "identity": {
+        "observation": "The apple silhouette in the global navigation leaves a bite-shaped opening on the right and a separate leaf above the fruit.",
+        "source": "https://www.apple.com/"
+      },
+      "colors": {
+        "focus": {
+          "hex": "#0071E3",
+          "context": "Keyboard focus outline in the US homepage stylesheet",
+          "source": "https://www.apple.com/"
+        },
+        "ink": {
+          "hex": "#1D1D1F",
+          "context": "Default body and headline text in the light theme",
+          "source": "https://www.apple.com/"
+        },
+        "paper": {
+          "hex": "#FFFFFF",
+          "context": "Default light page background",
+          "source": "https://www.apple.com/"
+        },
+        "nav": {
+          "hex": "#333336",
+          "context": "Secondary navigation color on light surfaces",
+          "source": "https://www.apple.com/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "SF Pro Display",
+          "context": "Headline styles on the US homepage",
+          "source": "https://www.apple.com/"
+        },
+        {
+          "family": "SF Pro Text",
+          "context": "Body text and global navigation on the US site",
+          "source": "https://www.apple.com/"
+        }
+      ],
+      "preview": {
+        "accent": "focus",
+        "heading": "SF Pro Display",
+        "body": "SF Pro Text"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/apple.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Apple silhouette with separate leaf",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#000000"
+        ],
+        "sourceSha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c",
+        "sha256": "45818157bafa652381453102e26f99c59ab8ee9cd4c935de5d5d75545991c872"
+      }
+    },
+    {
+      "path": "kits/technology/microsoft.brandx",
+      "id": "microsoft",
+      "name": "Microsoft",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.microsoft.com/",
+      "identity": {
+        "observation": "Four colored squares form a two-by-two grid with narrow gaps. The horizontal lockup places the gray wordmark to the right of that grid.",
+        "source": "https://blogs.microsoft.com/blog/2012/08/23/microsoft-unveils-a-new-look/"
+      },
+      "colors": {
+        "blue": {
+          "hex": "#00A4EF",
+          "context": "Lower left tile in a third-party copy of the 2012 lockup on Wikimedia Commons",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+        },
+        "orange": {
+          "hex": "#F25022",
+          "context": "Upper left tile in the same Wikimedia Commons reproduction",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+        },
+        "green": {
+          "hex": "#7FBA00",
+          "context": "Upper right tile in the same Wikimedia Commons reproduction",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+        },
+        "yellow": {
+          "hex": "#FFB900",
+          "context": "Lower right tile in the same Wikimedia Commons reproduction",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+        },
+        "wordmark": {
+          "hex": "#737373",
+          "context": "Wordmark in the Wikimedia Commons reproduction",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg"
+        },
+        "link": {
+          "hex": "#0067B8",
+          "context": "Link text and primary button background on the US site map",
+          "source": "https://www.microsoft.com/en-us/sitemap"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Segoe UI",
+          "context": "Body text on the US site map",
+          "source": "https://www.microsoft.com/en-us/sitemap"
+        }
+      ],
+      "preview": {
+        "accent": "blue",
+        "heading": "Segoe UI",
+        "body": "Segoe UI"
+      },
+      "logo": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
+        "credit": "Wikimedia Commons",
+        "variant": "Four-color symbol and gray wordmark, 2012 lockup",
+        "terms": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+        "license": "The source page labels the artwork PD-textlogo. Trademark rights are separate.",
+        "fills": [
+          "#737373",
+          "#F25022",
+          "#7FBA00",
+          "#00A4EF",
+          "#FFB900"
+        ],
+        "sourceSha256": "34ec1619e4a62515d67c5240fe5762ef5a1838fe67d2fb1fb0b001099cebf1db",
+        "sha256": "1b65b1e42ee42f59b49043930f21e0f2e90aedb4248e5463c8ceda66a9c5440d"
+      }
+    },
+    {
+      "path": "kits/technology/samsung.brandx",
+      "id": "samsung",
+      "name": "Samsung",
+      "revision": "1",
+      "reviewed": "2026-12-23",
+      "website": "https://www.samsung.com/us/",
+      "identity": {
+        "observation": "The Samsung lettermark uses uppercase letters with a crossbar-free A. The open space around the name is part of the treatment.",
+        "source": "https://www.samsung.com/us/about-us/brand-identity/logo/"
+      },
+      "colors": {
+        "blue": {
+          "hex": "#1428A0",
+          "context": "Samsung Blue in the lettermark guide",
+          "source": "https://www.samsung.com/us/about-us/brand-identity/logo/"
+        },
+        "black": {
+          "hex": "#000000",
+          "context": "Black lettermark option, converted from the published RGB values",
+          "source": "https://www.samsung.com/us/about-us/brand-identity/logo/"
+        },
+        "white": {
+          "hex": "#FFFFFF",
+          "context": "White lettermark option in the same guide",
+          "source": "https://www.samsung.com/us/about-us/brand-identity/logo/"
+        }
+      },
+      "fonts": [
+        {
+          "family": "Samsung Sharp Sans",
+          "context": "Display family in the brand typography guide",
+          "source": "https://www.samsung.com/us/about-us/brand-identity/color-and-typo/"
+        },
+        {
+          "family": "SamsungOne",
+          "context": "Body text family in the US homepage stylesheet",
+          "source": "https://www.samsung.com/us/"
+        }
+      ],
+      "preview": {
+        "accent": "blue",
+        "heading": "Samsung Sharp Sans",
+        "body": "SamsungOne"
+      },
+      "logo": {
+        "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/samsung.svg",
+        "credit": "Simple Icons 16.41.0",
+        "variant": "Blue lettermark",
+        "terms": "https://github.com/simple-icons/simple-icons/blob/16.41.0/DISCLAIMER.md",
+        "license": "Simple Icons uses CC0-1.0 for its collection. No individual logo or trademark license is implied.",
+        "fills": [
+          "#1428A0"
+        ],
+        "sourceSha256": "4a241ca8ebab6e71883b172acb9fb454efa69f308e4f2c31ec80668aeb6627d9",
+        "sha256": "daac4489e75bd86e5538549c6706d7f4fff10816ed870fc9bb74085d0bf5a93d"
       }
     }
   ]
