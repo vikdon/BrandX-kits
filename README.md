@@ -19,6 +19,27 @@ Start with the BRANDX Core Kit to see how one file carries a visual identity. Th
 
 The [examples directory](examples/) contains the four standalone files. In Avenor, compare the [market data](https://brandx.vikdon.com/editor/?sample=avenor&view=json&file=assets/market-matrix.json) with the [generative AI rules](https://brandx.vikdon.com/editor/?sample=avenor&module=generative-ai) and the [delivery checks](https://brandx.vikdon.com/editor/?sample=avenor&module=brand-compliance). A tool can measure duration against the specified limit. A reviewer still needs to confirm that the vehicle matches the approved artwork.
 
+## Read a campaign kit
+
+| Language | Package | Install in your application |
+| --- | --- | --- |
+| JavaScript · Node.js 22+ | [@vikdon/brandx on npm](https://www.npmjs.com/package/@vikdon/brandx) | `npm install @vikdon/brandx` |
+| Python 3.10+ | [vikdon-brandx on PyPI](https://pypi.org/project/vikdon-brandx/) | `python -m pip install vikdon-brandx` |
+| PHP 8.2+ · 64-bit | [vikdon/brandx on Packagist](https://packagist.org/packages/vikdon/brandx) | `composer require vikdon/brandx` |
+
+For example, install the JavaScript package in your application. Save this as `campaign.mjs` beside the downloaded [Avenor Motors kit](https://raw.githubusercontent.com/vikdon/BrandX-kits/v1.0.0/examples/avenor.brandx) and run `node campaign.mjs`.
+
+```js
+import { readFile } from 'node:fs/promises';
+import { Kit } from '@vikdon/brandx';
+
+const kit = await Kit.fromBytes(await readFile(new URL('./avenor.brandx', import.meta.url)));
+const rules = kit.rules('brand-compliance');
+console.log(kit.brand.name, rules.length);
+```
+
+The example prints `Avenor Motors 5`. These five delivery checks are part of the campaign's 80 rules. For a contractor handoff, the [SDK examples](https://github.com/vikdon/BrandX-sdk/tree/main/examples) export a JSON brief with colors, fonts, logo references and available rules. Community Core Kits may omit campaign modules.
+
 ## Automotive community kits
 
 These independent Core Kits document public design references for software tests and prototypes. Each entry covers one marque. No manufacturer has endorsed this collection. The kits contain no automotive logo artwork, vehicle photos or proprietary font files.
