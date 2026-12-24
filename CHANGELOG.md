@@ -1,6 +1,6 @@
 # Release history
 
-## Unreleased
+## 1.1.1 · 24 December 2026
 
 - Avenor Motors, revision 4: all assets are available under CC BY 4.0 without an additional restriction. This now includes the S6 image, which was limited to internal use.
 - Northform, revision 2027.2: the Shell 03 campaign image is available under CC BY 4.0.

@@ -1,6 +1,6 @@
 # BRANDX Kits
 
-**Collection 1.1.0** · BRANDX 1.0 · 23 December 2026 · Viktor Donner
+**Collection 1.1.1** · BRANDX 1.0 · 24 December 2026 · Viktor Donner
 
 Bring a brand into a template, app or AI workflow with a single `.brandx` file. Every kit includes a primary SVG logo, color values and typeface references. The logo travels with the kit, so a tool can read it offline.
 
