@@ -163,4 +163,4 @@ The last command checks the catalog, directory, logo hashes and package contents
 
 The collection is independent of the brands it references. Third-party logos, names and fonts remain subject to their own terms. BRANDX grants no trademark rights or endorsement. Review [the artwork notices](logos/NOTICE.md) and the asset records in `core.json` before reuse. Obtain current artwork and permissions from the brand owner for production.
 
-The BRANDX example includes its font license in `assets/font-license.json`. Some images in the fictional campaigns are for demonstration only.
+The BRANDX example includes its font license in `assets/font-license.json`. The artwork and images of the fictional Avenor, Mirelle and Northform campaigns are available under CC BY 4.0. The product images are AI-generated concepts and prove nothing about a real product. The rules inside these kits show how a brand can instruct its partners. They do not add conditions to the license.
